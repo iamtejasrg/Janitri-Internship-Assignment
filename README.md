@@ -1,5 +1,5 @@
-# Janitri-Internship-Assignment
-This repository contains the Janitri Internship assignment project, implementing UI test automation for the Janitri Dashboard login page using Java, Selenium WebDriver, Maven, TestNG, and the Page Object Model (POM) framework.
+# Janitri- Website- Automation
+This repository contains the Janitri Website project, implementing UI test automation for the Janitri Dashboard login page using Java, Selenium WebDriver, Maven, TestNG, and the Page Object Model (POM) framework.
 
 ## Project Overview
 The purpose of this project is to automate the UI testing of the **Janitri Dashboard**:
